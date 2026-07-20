@@ -15,10 +15,9 @@ npm run start
 ## ผลลัพธ์ที่คาดหวัง
 
 โปรแกรมต้องแสดงชื่อ รหัสนักศึกษา ระบบปฏิบัติการ และ Node.js version
-
 ## หลักฐานผลลัพธ์
 
-วางภาพหน้าจอจาก Terminal หรือคัดลอกข้อความผลลัพธ์ไว้ที่นี่
+<img width="790" height="132" alt="Screenshot 2026-07-20 100546" src="https://github.com/user-attachments/assets/b736b248-c71e-403a-9480-9cad889545fb" />
 
 ## References & AI Assistance
 
